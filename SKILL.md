@@ -8,10 +8,10 @@ description: Executable run plan that refreshes a repo's docs/PROJ-SCHEMA.md bac
 Brings `docs/PROJ-SCHEMA.md` back to conformance with the current data layer — not by
 hand-editing diagrams and calling it maintained, but by scanning the schema sources,
 registering the drift, and executing the update-schema-doc command's contract
-gate-by-gate. The manifest (`plan.yaml`, `noizu.run-plan/v1`) is normative — this file
+gate-by-gate. The manifest (`plan.yaml`, `nrp.run-plan/v1`) is normative — this file
 orients; the runner executes from the manifest.
 
-The plan **promotes the update-schema-doc maintenance command** (NoizuPromptLingo,
+The plan **promotes the update-schema-doc maintenance command** (the source repo's,
 `commands/update-schema-doc.md`) from a guide into an executable run: the command's
 structure contract becomes m2's section plan, its ERD conventions become m3's gates,
 its size bounds and summary-sync rules become the bundled checker's checks, and its

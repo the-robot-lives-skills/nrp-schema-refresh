@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-schema-refresh
 title: Schema Doc Refresh — bring PROJ-SCHEMA.md back to conformance with the current data layer
 description: >-
@@ -23,8 +23,8 @@ changelog:
 
 x-sources: >-
   Authored from the update-schema-doc maintenance command in
-  Portfolio/Apps/AI/NoizuPromptLingo — canonical copy commands/update-schema-doc.md;
-  byte-identical variants exist (commands/npl-update-schema-doc.md,
+
+  byte-identical variants exist (fenced and .claude command copies,
   .claude/commands/update-schema-doc.md, staging and worktree copies) and are noted
   here so future drift between them can be reconciled against this plan's contract
   citations. The command supplies everything this plan gates on: the Mermaid ERD
@@ -35,7 +35,7 @@ x-sources: >-
   < 200 lines), the section template (column table + Indexes/Constraints lines), the
   data-source precedence (Liquibase changelogs primary > model code secondary >
   fixtures tertiary), the updated_at timestamp convention, and the summary-sync and
-  maintenance-checklist rules. Living example: the NoizuPromptLingo repo's own
+  maintenance-checklist rules. Living example: the source repo's own
   docs/PROJ-SCHEMA.md + docs/PROJ-SCHEMA.summary.md + docs/schema/*.md tree.
 
 runs_dir: runs/{plan.name}/{run_id}

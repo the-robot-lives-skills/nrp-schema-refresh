@@ -23,8 +23,8 @@ the target repo (outward-facing). It merges nothing, ever: promotion belongs to
 
 - Verify branch + clean index before any git write; no `git stash`.
 - Commit message: `docs(schema): refresh PROJ-SCHEMA to current data layer` style,
-  one line on the drift classes resolved; end with the co-author line:
-  `Co-Authored-By: Loom <loom@therobotlives.com>`.
+  one line on the drift classes resolved; end with the configured co-author line, if the repo requires one:
+  e.g. `Co-Authored-By: <bot-name> <bot@example.com>`.
 - Only the schema docs belong in this commit — `docs/PROJ-SCHEMA.md`,
   `docs/PROJ-SCHEMA.summary.md`, any `docs/schema/*.md`. Unrelated working-tree noise
   stays out.
@@ -34,7 +34,7 @@ the target repo (outward-facing). It merges nothing, ever: promotion belongs to
 State: the drift classes resolved with counts from the register (new / renamed /
 dropped / undocumented-detail), the source-of-truth range covered (which changesets),
 the bundled checker's exit-0 receipt, and the follow-ups that did NOT land here.
-PRs end with `Co-Authored-By: Loom <loom@therobotlives.com>`.
+PRs end with the configured co-author trailer, if the repo requires one.
 
 ## 4. Write the refresh record
 

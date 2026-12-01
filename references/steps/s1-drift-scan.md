@@ -7,7 +7,7 @@ from memory.
 ## 1. Locate the sources (in precedence order, per the update-schema-doc command)
 
 1. **Liquibase changelogs (primary/authoritative).** Look for
-   `<repo>/liquibase/changelogs/` (NPL layout) or any `liquibase/` tree with
+   `<repo>/liquibase/changelogs/` (house layout) or any `liquibase/` tree with
    `changeset-*.yaml` files, plus the master changelog that includes them. Where
    changelogs exist, they outrank everything else — an Ecto field that contradicts the
    changeset chain is a drift-register conflict note, not a license to document the
